@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Medicare</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 120px 5% 60px;
+            background: linear-gradient(135deg, var(--clr-primary-light), var(--clr-secondary-light));
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--clr-dark);
+        }
+
+        .page-header p {
+            color: var(--clr-gray);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            padding: 5rem 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            color: var(--clr-gray);
+            font-size: 1.1rem;
+        }
+
+        .about-image {
+            border-radius: var(--border-radius-lg);
+            overflow: hidden;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .about-image img {
+            width: 100%;
+            display: block;
+        }
+
+        .values-section {
+            padding: 5rem 5%;
+            background: var(--clr-white);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .value-card {
+            padding: 2rem;
+            border-radius: var(--border-radius-lg);
+            background: var(--clr-light);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+            background: white;
+        }
+
+        .value-card i {
+            font-size: 2.5rem;
+            color: var(--clr-primary);
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar glass">
+        <div class="logo">
+            <i class="fa-solid fa-staff-snake text-primary"></i>
+            <span>Medi<span class="text-primary text-bold">care</span></span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="text-primary">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Doctor Login</a>
+            <a href="index.html" class="btn btn-primary">Patient Login</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <h1>About Medicare</h1>
+        <p>Leading the future of digital healthcare with compassion, innovation, and excellence.</p>
+    </div>
+
+    <section class="about-content">
+        <div class="about-text">
+            <h2>Our Mission</h2>
+            <p>At Medicare, we believe that managing healthcare should be as seamless as possible. Our platform bridges
+                the gap between expert medical professionals and patients needing quality care.</p>
+            <p>Founded in 2026, we have rapidly grown to become the premier hospital management system, providing
+                state-of-the-art digital tools for appointments, prescriptions, and daily health routines.</p>
+            <ul style="list-style: none; margin-top: 2rem;">
+                <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-secondary mr-2"
+                        style="margin-right: 10px;"></i> 24/7 Access to Medical Records</li>
+                <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-secondary mr-2"
+                        style="margin-right: 10px;"></i> Top-tier Specialists Network</li>
+                <li style="margin-bottom: 1rem;"><i class="fa-solid fa-check text-secondary mr-2"
+                        style="margin-right: 10px;"></i> Integrated Pharmacy Delivery</li>
+            </ul>
+        </div>
+        <div class="about-image">
+            <img src="assets/hero_bg.png" alt="Hospital Facility">
+        </div>
+    </section>
+
+    <section class="values-section">
+        <div class="section-header">
+            <h2>Our Core Values</h2>
+            <p>The principles that guide our every interaction.</p>
+        </div>
+        <div class="values-grid">
+            <div class="value-card">
+                <i class="fa-solid fa-heart-circle-check"></i>
+                <h3>Compassion</h3>
+                <p class="text-gray mt-4">We treat every patient with empathy, respect, and deep understanding of their
+                    unique needs.</p>
+            </div>
+            <div class="value-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Integrity</h3>
+                <p class="text-gray mt-4">We uphold the highest standards of data security, privacy, and medical ethics.
+                </p>
+            </div>
+            <div class="value-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Innovation</h3>
+                <p class="text-gray mt-4">We continuously improve our platform using the latest technology to serve you
+                    better.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

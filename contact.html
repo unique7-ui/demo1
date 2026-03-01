@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Medicare</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .page-header {
+            padding: 120px 5% 60px;
+            background: linear-gradient(135deg, var(--clr-primary-light), var(--clr-secondary-light));
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--clr-dark);
+        }
+
+        .page-header p {
+            color: var(--clr-gray);
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-container {
+            padding: 5rem 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .contact-info-card {
+            background: var(--clr-dark);
+            color: white;
+            padding: 3rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--clr-primary-light);
+        }
+
+        .info-item h4 {
+            margin-bottom: 0.5rem;
+            font-family: var(--font-body);
+        }
+
+        .info-item p {
+            color: #cbd5e1;
+        }
+
+        .contact-form {
+            background: var(--clr-white);
+            padding: 3rem;
+            border-radius: var(--border-radius-lg);
+            box-shadow: var(--shadow-md);
+        }
+
+        textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--border-radius);
+            font-family: inherit;
+            resize: vertical;
+            min-height: 120px;
+            outline: none;
+            transition: var(--transition);
+        }
+
+        textarea:focus {
+            border-color: var(--clr-primary);
+            box-shadow: 0 0 0 3px var(--clr-primary-light);
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: 400px;
+            background: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--clr-gray);
+            font-size: 1.2rem;
+            margin-top: 4rem;
+        }
+
+        .map-placeholder i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: var(--clr-primary);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar glass">
+        <div class="logo">
+            <i class="fa-solid fa-staff-snake text-primary"></i>
+            <span>Medi<span class="text-primary text-bold">care</span></span>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="text-primary">Contact</a>
+        </nav>
+        <div class="auth-buttons">
+            <a href="index.html" class="btn btn-outline">Doctor Login</a>
+            <a href="index.html" class="btn btn-primary">Patient Login</a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <h1>Get in Touch</h1>
+        <p>We are here to help. Reach out to our 24/7 support team for any inquiries or assistance.</p>
+    </div>
+
+    <section class="contact-container">
+        <!-- Contact Info -->
+        <div class="contact-info-card">
+            <h2 style="margin-bottom: 2rem; font-size: 2rem;">Contact Information</h2>
+
+            <div class="info-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>Hospital Location</h4>
+                    <p>123 Healthcare Blvd, Medical District<br>New York, NY 10001</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h4>Emergency & Support</h4>
+                    <p>+1 (800) 555-0199<br>+1 (800) 555-0198</p>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>Email Us</h4>
+                    <p>support@medicare.com<br>appointments@medicare.com</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form">
+            <h2 style="margin-bottom: 2rem; font-size: 2rem;">Send a Message</h2>
+            <form
+                onsubmit="event.preventDefault(); showNotification('Message Sent', 'Our team will contact you shortly.', 'success'); this.reset();">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" class="input-with-icon" required
+                            style="width:100%; padding:0.8rem; border:1px solid #e2e8f0; border-radius:12px;">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" class="input-with-icon" required
+                            style="width:100%; padding:0.8rem; border:1px solid #e2e8f0; border-radius:12px;">
+                    </div>
+                </div>
+                <div class="form-group mt-4">
+                    <label>Email Address</label>
+                    <input type="email" class="input-with-icon" required
+                        style="width:100%; padding:0.8rem; border:1px solid #e2e8f0; border-radius:12px;">
+                </div>
+                <div class="form-group mt-4">
+                    <label>Your Message</label>
+                    <textarea placeholder="How can we help you?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full btn-lg mt-4">Send Message <i
+                        class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Map Placeholder -->
+    <div class="map-placeholder">
+        <div style="text-align: center;">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <p>Interactive Map Integration Here</p>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
